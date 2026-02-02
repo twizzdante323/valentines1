@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Dante ❤️ Jessica</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+margin: 0;
+font-family: 'Arial', sans-serif;
+background: linear-gradient(135deg, #ffc0cb, #f6a6d8);
+overflow: hidden;
+color: #4b004b;
+text-align: center;
+}
+
+.container {
+min-height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+.card {
+background: rgba(255,255,255,0.9);
+padding: 25px;
+border-radius: 25px;
+width: 90%;
+max-width: 360px;
+box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+position: relative;
+}
+
+.kuromi-top {
+width: 90px;
+position: absolute;
+top: -45px;
+right: -15px;
+}
+
+h1 {
+font-size: 2rem;
+}
+
+.heart {
+font-size: 4rem;
+animation: beat 1s infinite;
+}
+
+@keyframes beat {
+0% { transform: scale(1); }
+50% { transform: scale(1.25); }
+100% { transform: scale(1); }
+}
+
+button {
+padding: 14px 25px;
+font-size: 1.1rem;
+border-radius: 30px;
+border: none;
+cursor: pointer;
+margin-top: 15px;
+background: #ff69b4;
+color: white;
+font-weight: bold;
+}
+
+button:hover {
+background: #ff85c1;
+}
+
+/* Falling hearts + Kuromi */
+.fall {
+position: fixed;
+top: -10px;
+animation: fall linear infinite;
+}
+
+@keyframes fall {
+0% { transform: translateY(0); opacity: 1; }
+100% { transform: translateY(100vh); opacity: 0; }
+}
+
+.hidden {
+display: none;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Music -->
+<iframe width="0" height="0"
+src="https://www.youtube.com/embed/2Gqz9m6kN9o?autoplay=1&loop=1"
+allow="autoplay">
+</iframe>
+
+<div class="container">
+<div class="card" id="page1">
+<img class="kuromi-top"
+src="https://i.imgur.com/7yUvePI.png" alt="Kuromi">
+
+<h1>Hi Jessica 💕</h1>
+<div class="heart">💖</div>
+
+<p>
+You bring softness and magic into my life.<br><br>
+I have something special to ask you…
+</p>
+
+<h2>Will you be my Valentine? 💘</h2>
+
+<button onclick="yes()">YES 💗</button>
+</div>
+
+<div class="card hidden" id="page2">
+<img class="kuromi-top"
+src="https://i.imgur.com/Fh7VZ5K.png" alt="Kuromi">
+
+<h1>You said YES 😍</h1>
+<p>
+Jessica, you’re my favorite person.<br><br>
+Thank you for choosing me 💞
+</p>
+
+<p><b>— Love, Dante ❤️</b></p>
+
+<button onclick="alert('Forever yours, Jessica 💗')">
+Tap for Surprise 🎀
+</button>
+</div>
+</div>
+
+<script>
+function yes() {
+document.getElementById('page1').classList.add('hidden');
+document.getElementById('page2').classList.remove('hidden');
+}
+
+// Falling hearts + Kuromi
+setInterval(() => {
+const item = document.createElement('div');
+item.classList.add('fall');
+item.style.left = Math.random() * 100 + 'vw';
+item.style.fontSize = Math.random() * 20 + 20 + 'px';
+item.style.animationDuration = Math.random() * 3 + 2 + 's';
+item.innerHTML = Math.random() > 0.5 ? '💗' : '🎀';
+document.body.appendChild(item);
+setTimeout(() => item.remove(), 5000);
+}, 300);
+</script>
+
+</body>
+</html>
+
+
+On Mon, Feb 2, 2026 at 10:22 AM Dante Campbell <campbelldante323@gmail.com> wrote:
+https://YOUR-GITHUB-USERNAME.github.io/valentines
+
+
+On Mon, Feb 2, 2026 at 10:19 AM Dante Campbell <campbelldante323@gmail.com> wrote:
+https://YOUR-GITHUB-USERNAME.github.io/valentines
+
+
+On Mon, Feb 2, 2026 at 10:10 AM Dante Campbell <campbelldante323@gmail.com> wrote:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Dante ❤️ Jessica</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+margin: 0;
+font-family: 'Arial', sans-serif;
+background: linear-gradient(135deg, #ffc0cb, #f6a6d8);
+overflow: hidden;
+color: #4b004b;
+text-align: center;
+}
+
+.container {
+min-height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+.card {
+background: rgba(255,255,255,0.9);
+padding: 25px;
+border-radius: 25px;
+width: 90%;
+max-width: 360px;
+box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+position: relative;
+}
+
+.kuromi-top {
+width: 90px;
+position: absolute;
+top: -45px;
+right: -15px;
+}
+
+h1 {
+font-size: 2rem;
+}
+
+.heart {
+font-size: 4rem;
+animation: beat 1s infinite;
+}
+
+@keyframes beat {
+0% { transform: scale(1); }
+50% { transform: scale(1.25); }
+100% { transform: scale(1); }
+}
+
+button {
+padding: 14px 25px;
+font-size: 1.1rem;
+border-radius: 30px;
+border: none;
+cursor: pointer;
+margin-top: 15px;
+background: #ff69b4;
+color: white;
+font-weight: bold;
+}
+
+button:hover {
+background: #ff85c1;
+}
+
+/* Falling hearts + Kuromi */
+.fall {
+position: fixed;
+top: -10px;
+animation: fall linear infinite;
+}
+
+@keyframes fall {
+0% { transform: translateY(0); opacity: 1; }
+100% { transform: translateY(100vh); opacity: 0; }
+}
+
+.hidden {
+display: none;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Music -->
+<iframe width="0" height="0"
+src="https://www.youtube.com/embed/2Gqz9m6kN9o?autoplay=1&loop=1"
+allow="autoplay">
+</iframe>
+
+<div class="container">
+<div class="card" id="page1">
+<img class="kuromi-top"
+src="https://i.imgur.com/7yUvePI.png" alt="Kuromi">
+
+<h1>Hi Jessica 💕</h1>
+<div class="heart">💖</div>
+
+<p>
+You bring softness and magic into my life.<br><br>
+I have something special to ask you…
+</p>
+
+<h2>Will you be my Valentine? 💘</h2>
+
+<button onclick="yes()">YES 💗</button>
+</div>
+
+<div class="card hidden" id="page2">
+<img class="kuromi-top"
+src="https://i.imgur.com/Fh7VZ5K.png" alt="Kuromi">
+
+<h1>You said YES 😍</h1>
+<p>
+Jessica, you’re my favorite person.<br><br>
+Thank you for choosing me 💞
+</p>
+
+<p><b>— Love, Dante ❤️</b></p>
+
+<button onclick="alert('Forever yours, Jessica 💗')">
+Tap for Surprise 🎀
+</button>
+</div>
+</div>
+
+<script>
+function yes() {
+document.getElementById('page1').classList.add('hidden');
+document.getElementById('page2').classList.remove('hidden');
+}
+
+// Falling hearts + Kuromi
+setInterval(() => {
+const item = document.createElement('div');
+item.classList.add('fall');
+item.style.left = Math.random() * 100 + 'vw';
+item.style.fontSize = Math.random() * 20 + 20 + 'px';
+item.style.animationDuration = Math.random() * 3 + 2 + 's';
+item.innerHTML = Math.random() > 0.5 ? '💗' : '🎀';
+document.body.appendChild(item);
+setTimeout(() => item.remove(), 5000);
+}, 300);
+</script>
+
+</body>
+</html>
